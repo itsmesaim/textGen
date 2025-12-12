@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Output files
+*.pdf
+
+# Audio files
+*.mp3
+*.ogg
+*.wav
+*.m4a
+*.mp4
+*.mpeg
+*.mpga
+*.webm
+
+# Transcript outputs
+*transcript*.txt
+WhatsApp*.txt
+
+# ignore all .txt EXCEPT specific ones
+*.txt
+!requirements.txt
